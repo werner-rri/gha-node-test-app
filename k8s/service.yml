@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: gha-node-test-app
+spec:
+  type: ClusterIP
+  selector:
+    app: gha-node-test-app
+  ports:
+    - port: 80
+      targetPort: 3000
+      protocol: TCP
+      name: http

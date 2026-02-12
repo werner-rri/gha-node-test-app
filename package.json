@@ -1,0 +1,12 @@
+{
+  "name": "gha-node-test-app",
+  "version": "1.0.0",
+  "description": "Express API returning current date and time",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
